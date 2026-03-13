@@ -1,0 +1,1 @@
+Este repositório contém a minha jornada de aprendizado na linguagem C. O foco aqui é entender como o computador gerencia a memória, praticar lógica de programação estruturada e resolver problemas matemáticos de forma eficiente.
